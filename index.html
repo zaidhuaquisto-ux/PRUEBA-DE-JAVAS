@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+
+
+
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto Innovador: SuperCargador</title>
+    <style>
+
+        /* PARA LAS 3 RAYAS */
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilos para el botón que abre el menú */
+        .menu-btn {
+            font-size: 30px;
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 15px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        /* Estilos para el menú lateral */
+        .side-menu {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #111;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 60px;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .side-menu a {
+            padding: 8px 8px 8px 32px;
+            text-decoration: none;
+            font-size: 25px;
+            color: white;
+            display: block;
+            transition: 0.3s;
+        }
+
+        .side-menu a:hover {
+            background-color: #575757;
+        }
+
+        /* El botón para cerrar el menú */
+        .side-menu .close-btn {
+            font-size: 36px;
+            color: white;
+            position: absolute;
+            top: 0;
+            right: 25px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .content {
+            margin-left: 20px;
+            padding: 20px;
+        }
+
+
+
+
+
+
+
+
+
+
+        /* Esto ya lo estoy creando yo */
+        footer {
+            background-color: #2d3436; 
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .destacado {
+            background-color: #dfe6e9;
+            padding: 15px;
+            border-left: 5px solid #0984e3;
+            margin: 20px 0;
+        }
+        
+
+
+        nav {
+            background-color: #636e72;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffeaa7;
+        }
+
+
+
+
+
+
+
+        /* Estilos básicos para la página */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Contenedor principal */
+        .container {
+            width: 80%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        /* Título de la página */
+        h1 {
+            text-align: center;
+            color: #4CAF50;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        /* Descripción del producto */
+        .description {
+            font-size: 18px;
+            color: #333;
+            line-height: 1.6;
+            margin-top: 20px;
+            background-color: #e0f7fa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Sección de características */
+        .features {
+            margin-top: 30px;
+            background-color: #ffe082;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .features h2 {
+            color: #333;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .features ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .features li {
+            background-color: #fff3e0;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        /* Estilos para las imágenes */
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            max-width: 300px;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .image-container p {
+            font-size: 16px;
+            color: #555;
+            margin-top: 10px;
+        }
+
+
+
+
+
+        /* Sección de comentarios */
+        .reviews {
+            margin-top: 40px;
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .reviews h2 {
+            color: #333;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .reviews-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px; /* Espacio entre los cuadros de comentarios */
+            flex-wrap: wrap; /* Permite que los comentarios se ajusten a nuevas líneas si no caben */
+        }
+
+        .review {
+            background-color: #ffffff; /* Fondo blanco para los cuadros */
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: 30%; /* Controla el ancho de cada cuadro */
+            text-align: center;
+        }
+
+        .review p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        .review .author {
+            font-weight: bold;
+            color: #388e3c; /* Un color verde para el nombre */
+            margin-bottom: 10px;
+        }
+
+        .review:nth-child(odd) {
+            background-color: #e1f5fe; /* Color de fondo diferente para los comentarios impares */
+        }
+
+        .review:nth-child(even) {
+            background-color: #fff3e0; /* Color de fondo diferente para los comentarios pares */
+        }
+
+
+
+
+
+
+
+
+
+
+        /* Sección de preguntas frecuentes */
+        .faq {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f3f4f6; /* Fondo suave para toda la sección */
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil para darle profundidad */
+        }
+
+        .faq h2 {
+            color: #388e3c;
+            font-size: 28px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .question {
+            background-color: #ffffff; /* Fondo blanco para cada pregunta */
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Sombra suave en cada pregunta */
+            transition: transform 0.3s ease-in-out; /* Transición al hacer hover */
+        }
+
+        .question:hover {
+            transform: translateY(-5px); /* Efecto de levantamiento al pasar el mouse */
+        }
+
+        .question-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #388e3c; /* Color verde para la pregunta */
+            margin-bottom: 10px;
+        }
+
+        .answer {
+            font-size: 16px;
+            color: #555; /* Color gris para la respuesta */
+            line-height: 1.5;
+        }
+
+        /* Icono al lado de la pregunta */
+        .question-title::before {
+            content: "➤ "; /* Agregar un ícono de flecha antes de cada pregunta */
+            color: #388e3c;
+            font-size: 20px;
+            margin-right: 10px;
+        }
+
+
+
+
+        /* Formulario de contacto */
+        .contact-form {
+            margin-top: 40px;
+            background-color: #ffecb3;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .contact-form button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .contact-form button:hover {
+            background-color: #45a049;
+        }
+
+        /* Estilo para la sección de equipo */
+        .team-section {
+            margin-top: 60px;
+        }
+
+        .team-images {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .team-member {
+            text-align: center;
+            padding: 15px;
+            background-color: #f1f8e9;
+            border-radius: 8px;
+        }
+
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #388e3c;
+        }
+
+        .team-member p {
+            color: #333;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .team-member a {
+            display: block;
+            color: #388e3c;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .team-member a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- Contenido HTML -->
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <!-- El menú lateral que se desliza -->
+    <div class="side-menu" id="side-menu">
+        <a href="javascript:void(0)" class="close-btn" onclick="toggleMenu()">×</a>
+        <a href="#">Inicio</a>
+        <a href="#">Acerca de</a>
+        <a href="#">Servicios</a>
+        <a href="#">Contacto</a>
+    </div>
+
+    <div class="content">
+        
+        <p>Haz clic en el botón ☰ para abrir el menú lateral.</p>
+    </div>    
+
+
+
+
+    <header>
+        <h1>Cigarro Nutritivo 🚬</h1>
+        <p>Últimas novedades en productos</p>
+    </header>
+
+    <nav>
+        <a href="#"> Inicio</a>
+        <a href="#"> Nutrición</a>
+        <a href="#"> Productos</a>
+        <a href="#"> Contacto</a>
+    </nav>
+
+
+
+    <div class="container">
+        <h1>Producto Innovador: SuperCargador</h1>
+
+
+
+
+
+
+
+
+
+        <!-- Descripción del producto -->
+        <div class="description">
+            <p>Bienvenidos a la página de nuestro revolucionario producto, el <strong>SuperCargador</strong>. Este cargador ultra rápido es capaz de cargar cualquier dispositivo en menos de 10 minutos. Olvídate de los largos tiempos de espera y lleva tu experiencia de carga a un nivel superior.</p>
+        </div>
+
+
+
+
+
+
+
+        <!-- Imagen del producto, esta parte lo editare -->
+
+
+        <div class="image-container">
+            <div class="image-item">
+                <img src="cigarro.jpeg" alt="SuperCargador">
+                <div class="destacado"  > 
+                    <strong>Dato importante:</strong> Hola
+                </div>
+
+
+
+
+
+            </div>
+            <div class="image-item">
+                <img src="2cigarro.jpeg" alt="SuperCargador" />
+                <div class="destacado"  > 
+                    <strong>Dato importante:</strong> Hola
+                </div>
+            </div>
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- Características del producto -->
+        <div class="features">
+            <h2>Características del Producto:</h2>
+            <ul>
+                <li>Carga rápida para cualquier dispositivo</li>
+                <li>Diseño compacto y portátil</li>
+                <li>Compatible con todos los modelos de smartphones</li>
+                <li>Protección contra sobrecarga y cortocircuitos</li>
+                <li>Disponible en varios colores</li>
+                <li> Agregando mas cosas</li>
+            </ul>
+        </div>
+
+        <!-- Imagen de características -->
+        <div class="image-container">
+            <img src="cigarro.jpeg" alt="Características del producto">
+            <p>Imagen ilustrativa mostrando las características clave del SuperCargador.</p>
+        </div>
+
+
+
+
+
+
+        <!-- Comentarios de clientes -->
+        <div class="reviews">
+            <h2>Comentarios de Clientes:</h2>
+            <div class="reviews-container">
+                <div class="review">
+                    <p class="author">Juan Pérez</p>
+                    <p> ⭐⭐⭐⭐⭐</p>
+                    <p>"¡Me encanta este cargador! Carga mi teléfono en un abrir y cerrar de ojos. Definitivamente lo recomiendo a todos."</p>
+                </div>
+                <div class="review">
+                    <p class="author">Ana Martínez</p>
+                    <p>"Es el mejor cargador que he tenido. Es súper rápido y el diseño es increíble. ¡No puedo vivir sin él!"</p>
+                </div>
+                <div class="review">
+                    <p class="author">Carlos Sánchez</p>
+                    <p>"Funciona perfecto. Lo uso todos los días y la carga es impresionante. El único inconveniente es que a veces se calienta un poco, pero sigue funcionando perfectamente."</p>
+                </div>
+                <div class="review">
+                    <p class="author">Carlos Sánchez</p>
+                    <p>"Funciona perfecto. Lo uso todos los días y la carga es impresionante. El único inconveniente es que a veces se calienta un poco, pero sigue funcionando perfectamente."</p>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+
+
+        <!-- Imagen de testimonios -->
+        <div class="image-container">
+            <img src="2cigarro.jpeg" alt="Testimonios de clientes">
+            <p>Imagen representativa de los clientes felices usando el SuperCargador.</p>
+        </div>
+
+
+
+
+
+
+        <!-- Preguntas frecuentes -->
+        <div class="faq">
+            <h2>Preguntas Frecuentes:</h2>
+            <div class="question">
+                <p class="question-title">¿Cuánto tiempo tarda en cargar un dispositivo?</p>
+                <p class="answer">El SuperCargador carga completamente cualquier dispositivo en menos de 10 minutos.</p>
+            </div>
+            <div class="question">
+                <p class="question-title">¿Es compatible con todos los modelos de smartphones?</p>
+                <p class="answer">Sí, es compatible con todos los modelos de smartphones, tanto Android como iOS.</p>
+            </div>
+            <div class="question">
+                <p class="question-title">¿Es seguro usar el cargador durante la noche?</p>
+                <p class="answer">Sí, el SuperCargador está diseñado con protección contra sobrecarga y cortocircuitos, garantizando su seguridad durante el uso prolongado.</p>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+        <!-- Formulario de contacto -->
+        <div class="contact-form">
+            <h2>Contacto:</h2>
+            <p>¿Tienes preguntas o deseas más información? ¡Contáctanos!</p>
+            <form action="#">
+                <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+                <input type="email" id="email" name="email" placeholder="Tu correo electrónico" required>
+                <textarea id="message" name="message" rows="4" placeholder="Tu mensaje" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+
+        <!-- Sección de fotos y enlaces -->
+        <div class="team-section">
+            <h2 style="text-align: center; color: #388e3c; font-size: 28px;">Conoce al equipo</h2>
+            <div class="team-images" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+                <div class="team-member">
+                    <img src="2cigarro.jpeg" alt="Miembros del equipo 1" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                    <p style="text-align: center; color: #333; font-weight: bold;">Zaid Joseph Huaquisto Zapana</p>
+                    <a target="_blank" href="https://www.facebook.com/usuario1" style="display: block; text-align: center; color: #388e3c;">Ir a Facebook</a>
+                </div>
+                <div class="team-member">
+                    <img src="2cigarro.jpeg" alt="Miembros del equipo 2" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                    <p style="text-align: center; color: #333; font-weight: bold;">Flor Milagros Merma Kanna</p>
+                    <a target="_blank" href="https://www.facebook.com/usuario2" style="display: block; text-align: center; color: #388e3c;">Ir a Facebook</a>
+                </div>
+                <div class="team-member">
+                    <img src="cigarro.jpeg" alt="Miembros del equipo 3" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                    <p style="text-align: center; color: #333; font-weight: bold;">Ariana Danuska merma kanna</p>
+                    <a target="_blank" href="https://www.facebook.com/usuario3" style="display: block; text-align: center; color: #388e3c;">Ir a Facebook</a>
+                </div>
+                <div class="team-member">
+                    <img src="cigarro.jpeg" alt="Miembros del equipo 4" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                    <p style="text-align: center; color: #333; font-weight: bold;">Santiago Merma kanna</p>
+                    <a target="_blank" href="https://www.facebook.com/usuario4" style="display: block; text-align: center; color: #388e3c;">Ir a Facebook</a>
+                </div>
+                <div class="team-member">
+                    <img src="2cigarro.jpeg" alt="Miembros del equipo 5" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover;">
+                    <p style="text-align: center; color: #333; font-weight: bold;">Compañera que siempre llega tarde</p>
+                    <a target="_blank" href="https://www.facebook.com/usuario5" style="display: block; text-align: center; color: #388e3c;">Ir a Facebook</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+<!-- Aquí va el código JavaScript, justo antes de </body> -->
+    <script>
+        // Función para abrir y cerrar el menú
+        function toggleMenu() {
+            var menu = document.getElementById("side-menu");
+
+            // Si el menú está cerrado, abrirlo
+            if (menu.style.width === "0px" || menu.style.width === "") {
+                menu.style.width = "250px"; // Abrir el menú
+                document.querySelector(".content").style.marginLeft = "250px"; // Mover el contenido a la derecha
+            } else {
+                menu.style.width = "0"; // Cerrar el menú
+                document.querySelector(".content").style.marginLeft = "0"; // Restaurar el contenido
+            }
+        }
+    </script>
+
+    
+</body>
+
+<footer>
+    <p>© Creatividad e Innovación</p>
+</footer>
+</html>
